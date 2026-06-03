@@ -1,0 +1,24 @@
+{
+  "name": "@watchthisnext/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@watchthisnext/db": "workspace:*",
+    "@watchthisnext/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@watchthisnext/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

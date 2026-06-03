@@ -1,0 +1,36 @@
+{
+  "name": "watchthisnext",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "check-types": "pnpm -r check-types",
+    "dev:web": "pnpm --filter web dev",
+    "db:push": "pnpm --filter @watchthisnext/db db:push",
+    "db:studio": "pnpm --filter @watchthisnext/db db:studio",
+    "db:generate": "pnpm --filter @watchthisnext/db db:generate",
+    "db:migrate": "pnpm --filter @watchthisnext/db db:migrate",
+    "db:start": "pnpm --filter @watchthisnext/db db:start",
+    "db:watch": "pnpm --filter @watchthisnext/db db:watch",
+    "db:stop": "pnpm --filter @watchthisnext/db db:stop",
+    "db:down": "pnpm --filter @watchthisnext/db db:down",
+    "check": "biome check --write ."
+  },
+  "dependencies": {
+    "@watchthisnext/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.0",
+    "@types/node": "^22.13.14",
+    "@watchthisnext/config": "workspace:*",
+    "typescript": "catalog:"
+  },
+  "packageManager": "pnpm@10.12.1"
+}

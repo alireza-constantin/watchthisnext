@@ -1,0 +1,3 @@
+{
+  "extends": "@watchthisnext/config/tsconfig.base.json"
+}
